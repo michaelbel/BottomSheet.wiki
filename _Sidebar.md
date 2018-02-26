@@ -1,5 +1,5 @@
 * [Home][home]
 * [Getting started][start]
 
-[home]: https://github.com/bottomsheet/wiki
-[start]: https://github.com/bottomsheet/wiki/Start
+[home]: https://github.com/michaelbel/BottomSheet/wiki
+[start]: https://github.com/michaelbel/BottomSheet/wiki/Start
