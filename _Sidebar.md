@@ -1,7 +1,5 @@
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Getting started][start]
 
-[home]: https://github.com/bottomsheet/wiki/Home
-[techdocs]: https://github.com/bottomsheet/wiki/Usage
-[usermanual]: https://github.com/bottomsheet/wiki/Themes
+[home]: https://github.com/bottomsheet/wiki
+[start]: https://github.com/bottomsheet/wiki/Start
