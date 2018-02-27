@@ -69,6 +69,16 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
 Coming soon.
 
 ***
+### Set Content type
+```java
+BottomSheet.LIST or BottomSheet.GRID types.
+List by default.
+```java
+builder.setContentType(BottomSheet.LIST);
+builder.setContentType(BottomSheet.GRID);
+```
+
+***
 ### Set Title text color
 Examples:
 ```java
@@ -78,31 +88,112 @@ builder.setTitleTextColor(getResources().getColor(R.color.my_color));
 builder.setTitleTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
-
-
-
-
-
-
-
-### Change content type
-```java
-builder.setContentType(BottomSheet.LIST);
-builder.setContentType(BottomSheet.GRID);
-```
+***
 ### Set Items text color
-### Set Background color
-### Set Icons color
-### Set Item selector
-### Set Full width
-### Set Cell height
-### Set Dividers
-### Set Title multiline
-### Set Dark theme
-### Set Window dimming
-### Set Callback
-### Show
+Examples:
+```java
+builder.setItemTextColor(Color.RED);
+builder.setItemTextColor(0xFFFF5252);
+builder.setItemTextColor(getResources().getColor(R.color.my_color));
+builder.setItemTextColor(ContextCompat.getColor(context, R.color.my_color));
+```
 
+***
+### Set Background color
+Examples:
+```java
+builder.setBackgroundColor(Color.RED);
+builder.setBackgroundColor(0xFFFF5252);
+builder.setBackgroundColor(getResources().getColor(R.color.my_color));
+builder.setBackgroundColor(ContextCompat.getColor(context, R.color.my_color));
+```
+
+***
+### Set Icons color
+Examples:
+```java
+builder.setIconColor(Color.RED);
+builder.setIconColor(0xFFFF5252);
+builder.setIconColor(getResources().getColor(R.color.my_color));
+builder.setIconColor(ContextCompat.getColor(context, R.color.my_color));
+```
+
+***
+### Set Items selector
+Coming soon.
+
+*** 
+### Set Full width
+Boolean or BoolRes int types.
+```java
+builder.setFullWidth(true);
+builder.setFullWidth(R.bool.full_width);
+```
+
+***
+### Set Cell height
+Int value. 48dp by default.
+```java
+builder.setCellHeight(Utils.dp(this, 52);
+```
+
+***
+### Set Dividers
+Boolean or BoolRes int types.
+```java
+builder.setDividers(true);
+builder.setDividers(R.bool.dividers);
+```
+
+***
+### Set Title multiline
+Boolean or BoolRes int types.
+```java
+builder.setTitleMultiline(true);
+builder.setTitleMultiline(R.bool.multiline);
+```
+
+*** 
+### Set Dark theme.
+Boolean or BoolRes int types.
+```java
+builder.setDarkTheme(true);
+builder.setDarkTheme(R.bool.multiline);
+```
+
+*** 
+### Set Theme
+Coming soon.
+
+***
+### Set Window dimming
+Int value range from 0 to 255.
+```java
+builder.setWindowDimming(100);
+```
+
+***
+### Set Callback
+BottomSheetCallback type.
+```java
+builder.setCallback(new BottomSheetCallback() {
+    @Override
+    public void onShown() {
+        // your code here.        
+    }
+
+    @Override
+    public void onDismissed() {
+        // and here.
+    }
+});
+```
+
+***
+### Show
+And the last call
 ```java
 builder.show();
 ```
+
+the end.
