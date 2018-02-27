@@ -6,21 +6,19 @@ import org.michaelbel.bottomsheet.Utils;
 ```java
 BottomSheet.Builder builder = new BottomSheet.Builder(context);
 ```
-
+***
 ### Set Title
+Charsequence, String or resurce int types.
 ```java
-
-String text = "myTitle";
-CharSecuence text = "myTitle";
-int text = R.string.my_title;
-
-builder.setTitle(text);
+builder.setTitle("My title");
+builder.setTitle(R.string.my_title);
 ```
-And TextView getter:
+And title textView getter:
 ```java
-builder.getTitleTextView();
+builder.getTitleTextView().setText("Any my text");
+builder.getTitleTextView().setLinex(2);
 ```
-
+***
 ### Set Items
 
 ### Set CustomView
