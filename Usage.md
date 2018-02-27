@@ -7,6 +7,7 @@ import org.michaelbel.bottomsheet.Utils;
 BottomSheet.Builder builder = new BottomSheet.Builder(context);
 ```
 ***
+
 ### Set Title
 CharSequence, String and resurce int types.
 ```java
@@ -19,40 +20,87 @@ builder.getTitleTextView().setText("Any my text");
 builder.getTitleTextView().setLinex(2);
 ```
 ***
-### Set Items
 
+### Set Items
+Firstly, set the items: (CharSequence, String or Resurce int) like this:
+```java
+String[] items = new String[] {
+    "Share",
+    "Upload",
+    "Copy",
+    "Print this page"
+};
+
+CharSequence[] items = new CharSequence[] {
+    "Share",
+    "Upload",
+    "Copy",
+    "Print this page"
+};
+
+int[] items = new int[] {
+    R.string.share,
+    R.string.upload,
+    R.string.copy,
+    R.string.print_this_page
+};
+```
+Secondly, if you want to use the icons:
+```java
+int[] icons = new int[] {
+    R.drawable.ic_share,
+    R.drawable.ic_upload,
+    R.drawable.ic_copy,
+    R.drawable.ic_printer
+};
+```
+And call the method:
+```java
+builder.setItems(items, icons, new DialogInterface.OnClickListener() {
+    @Override
+    public void onClick(DialogInterface dialog, int which) {
+        // your code here.
+    }
+});
+```
+
+***
 ### Set CustomView
+Coming soon.
+
+***
+### Set Title text color
+Examples:
+```java
+builder.setTitleTextColor(Color.RED);
+builder.setTitleTextColor(0xFFFF5252);
+builder.setTitleTextColor(getResources().getColor(R.color.my_color));
+builder.setTitleTextColor(ContextCompat.getColor(context, R.color.my_color));
+```
+
+
+
+
+
+
+
 
 ### Change content type
 ```java
 builder.setContentType(BottomSheet.LIST);
 builder.setContentType(BottomSheet.GRID);
 ```
-
-### Set Title text color
-
 ### Set Items text color
-
 ### Set Background color
-
 ### Set Icons color
-
 ### Set Item selector
-
 ### Set Full width
-
 ### Set Cell height
-
 ### Set Dividers
-
 ### Set Title multiline
-
 ### Set Dark theme
-
 ### Set Window dimming
-
 ### Set Callback
-
 ### Show
 
 ```java
