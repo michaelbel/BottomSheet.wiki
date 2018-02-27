@@ -70,7 +70,6 @@ Coming soon.
 
 ***
 ### Set Content type
-```java
 BottomSheet.LIST or BottomSheet.GRID types.
 List by default.
 ```java
