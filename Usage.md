@@ -1,5 +1,5 @@
 ### Menu
-* [Set Full width](https://github.com/michaelbel/BottomSheet/wiki/Usage/_edit#set-full-width)
+* [Set Full width](https://github.com/michaelbel/BottomSheet/wiki/Usage/#set-full-width)
 ***
 
 ```java
