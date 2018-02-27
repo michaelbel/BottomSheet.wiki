@@ -123,15 +123,14 @@ Coming soon.
 
 *** 
 ### Set Full width
-Boolean or BoolRes int types.
+Boolean or BoolRes types.
 ```java
 builder.setFullWidth(true);
 builder.setFullWidth(R.bool.full_width);
 ```
-
-With Full width | By default
+Full width | By default
 ---- | ----
-![WithFullWidth](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![ByDefault](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
+![image1](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![image2](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
 
 ***
 ### Set Cell height
