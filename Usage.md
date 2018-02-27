@@ -9,7 +9,7 @@ BottomSheet.Builder builder = new BottomSheet.Builder(context);
 ***
 
 ### Set Title
-CharSequence, String and resurce int types.
+CharSequence, String or Resurce Int types.
 ```java
 builder.setTitle("My title");
 builder.setTitle(R.string.my_title);
