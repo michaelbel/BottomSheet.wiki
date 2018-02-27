@@ -1,7 +1,3 @@
-### Menu
-* [Set Full width](https://github.com/michaelbel/BottomSheet/wiki/Usage/#set-full-width)
-***
-
 ```java
 import org.michaelbel.bottomsheet.BottomSheet;
 import org.michaelbel.bottomsheet.BottomSheetCallback;
@@ -13,7 +9,7 @@ BottomSheet.Builder builder = new BottomSheet.Builder(context);
 ***
 
 ### Set Title
-CharSequence, String or Resurce Int types.
+CharSequence, String or StringRes types.
 ```java
 builder.setTitle("My title");
 builder.setTitle(R.string.my_title);
@@ -26,7 +22,7 @@ builder.getTitleTextView().setLinex(2);
 ***
 
 ### Set Items
-Firstly, set the items: (CharSequence, String or Resurce int) like this:
+Firstly, set the items: (CharSequence, String or StringRes types) like this:
 ```java
 String[] items = new String[] {
     "Share",
@@ -138,14 +134,15 @@ Full width | By default
 
 ***
 ### Set Cell height
-Int value. 48dp by default.
+Integer type. 
+48dp by default.
 ```java
 builder.setCellHeight(Utils.dp(this, 52);
 ```
 
 ***
 ### Set Dividers
-Boolean or BoolRes int types.
+Boolean or BoolRes types.
 ```java
 builder.setDividers(true);
 builder.setDividers(R.bool.dividers);
@@ -157,7 +154,7 @@ Coming soon
 
 ***
 ### Set Title multiline
-Boolean or BoolRes int types.
+Boolean or BoolRes types.
 ```java
 builder.setTitleMultiline(true);
 builder.setTitleMultiline(R.bool.multiline);
@@ -165,7 +162,7 @@ builder.setTitleMultiline(R.bool.multiline);
 
 *** 
 ### Set Dark theme.
-Boolean or BoolRes int types.
+Boolean or BoolRes types.
 ```java
 builder.setDarkTheme(true);
 builder.setDarkTheme(R.bool.multiline);
@@ -177,7 +174,7 @@ Coming soon.
 
 ***
 ### Set Window dimming
-Int value range from 0 to 255.
+Integer type. Range from 0 to 255.
 ```java
 builder.setWindowDimming(100);
 ```
