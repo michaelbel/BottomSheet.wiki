@@ -129,6 +129,10 @@ builder.setFullWidth(true);
 builder.setFullWidth(R.bool.full_width);
 ```
 
+With Full width | By default
+---- | ----
+![WithFullWidth](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![ByDefault](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
+
 ***
 ### Set Cell height
 Int value. 48dp by default.
