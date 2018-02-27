@@ -145,6 +145,10 @@ builder.setDividers(R.bool.dividers);
 ```
 
 ***
+## Set Divider color
+Coming soon
+
+***
 ### Set Title multiline
 Boolean or BoolRes int types.
 ```java
