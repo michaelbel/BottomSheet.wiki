@@ -180,7 +180,7 @@ builder.setWindowDimming(100);
 ```
 
 ***
-### Set Callback
+## Set Callback
 BottomSheetCallback type.
 ```java
 builder.setCallback(new BottomSheetCallback() {
@@ -197,8 +197,7 @@ builder.setCallback(new BottomSheetCallback() {
 ```
 
 ***
-### Show
-And the last call
+## Show
 ```java
 builder.show();
 ```
