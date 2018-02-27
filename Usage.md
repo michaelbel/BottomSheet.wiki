@@ -128,8 +128,8 @@ Boolean or BoolRes types.
 builder.setFullWidth(true);
 builder.setFullWidth(R.bool.full_width);
 ```
-Full width | By default
----- | ----
+Full width|By default
+----|----
 ![image1](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![image2](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
 
 ***
