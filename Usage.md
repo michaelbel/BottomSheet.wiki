@@ -1,3 +1,7 @@
+### Menu
+* [Set Full width](https://github.com/michaelbel/BottomSheet/wiki/Usage/_edit#set-full-width)
+***
+
 ```java
 import org.michaelbel.bottomsheet.BottomSheet;
 import org.michaelbel.bottomsheet.BottomSheetCallback;
@@ -122,7 +126,7 @@ builder.setIconColor(ContextCompat.getColor(context, R.color.my_color));
 Coming soon.
 
 *** 
-### Set Full width
+## Set Full width
 Boolean or BoolRes types.
 ```java
 builder.setFullWidth(true);
