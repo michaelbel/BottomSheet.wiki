@@ -145,7 +145,7 @@ builder.setDividers(R.bool.dividers);
 ```
 
 ***
-## Set Divider color
+### Set Divider color
 Coming soon
 
 ***
