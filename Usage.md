@@ -197,7 +197,7 @@ builder.setCallback(new BottomSheetCallback() {
 ```
 
 ***
-## Show
+## Show dialog
 ```java
 builder.show();
 ```
