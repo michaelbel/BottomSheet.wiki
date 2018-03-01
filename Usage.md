@@ -51,7 +51,7 @@ int[] icons = new int[] {
     R.drawable.ic_share,
     R.drawable.ic_upload,
     R.drawable.ic_copy,
-    R.drawable.ic_printer
+    R.drawable.ic_print
 };
 ```
 And call the method:
@@ -138,7 +138,7 @@ Full width|By default
 
 ***
 ## Set Cell height
-Integer type. 
+Integer type.
 48dp by default.
 ```java
 builder.setCellHeight(Utils.dp(this, 52);
