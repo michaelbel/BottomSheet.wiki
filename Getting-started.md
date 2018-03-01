@@ -9,7 +9,7 @@ dependencies {
 }
 ```
 
-**2.** Create dialog and show him:
+**2.** Create and show dialog:
 ```java
 private void showDialog() {
 
