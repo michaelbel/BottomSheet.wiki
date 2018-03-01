@@ -12,7 +12,7 @@ dependencies {
 ```
 
 Maven
-```maven
+```xml
 <dependency>
   <groupId>org.michaelbel</groupId>
   <artifactId>bottomsheet</artifactId>
