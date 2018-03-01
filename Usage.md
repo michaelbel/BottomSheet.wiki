@@ -8,7 +8,7 @@ BottomSheet.Builder builder = new BottomSheet.Builder(context);
 ```
 ***
 
-### Set Title
+## Set Title
 CharSequence, String or StringRes types.
 ```java
 builder.setTitle("My title");
@@ -21,7 +21,7 @@ builder.getTitleTextView().setLinex(2);
 ```
 ***
 
-### Set Items
+## Set Items
 Firstly, set the items: (CharSequence, String or StringRes types) like this:
 ```java
 String[] items = new String[] {
@@ -65,11 +65,15 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
 ```
 
 ***
-### Set CustomView
+## Set Menu
 Coming soon.
 
 ***
-### Set Content type
+## Set CustomView
+Coming soon.
+
+***
+## Set Content type
 BottomSheet.LIST or BottomSheet.GRID types.
 List by default.
 ```java
@@ -78,7 +82,7 @@ builder.setContentType(BottomSheet.GRID);
 ```
 
 ***
-### Set Title text color
+## Set Title text color
 Examples:
 ```java
 builder.setTitleTextColor(Color.RED);
@@ -88,7 +92,7 @@ builder.setTitleTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
 ***
-### Set Items text color
+## Set Items text color
 Examples:
 ```java
 builder.setItemTextColor(Color.RED);
@@ -98,7 +102,7 @@ builder.setItemTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
 ***
-### Set Background color
+## Set Background color
 Examples:
 ```java
 builder.setBackgroundColor(Color.RED);
@@ -108,7 +112,7 @@ builder.setBackgroundColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
 ***
-### Set Icons color
+## Set Icons color
 Examples:
 ```java
 builder.setIconColor(Color.RED);
@@ -118,7 +122,7 @@ builder.setIconColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
 ***
-### Set Items selector
+## Set Items selector
 Coming soon.
 
 *** 
@@ -133,7 +137,7 @@ Full width|By default
 ![image1](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![image2](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
 
 ***
-### Set Cell height
+## Set Cell height
 Integer type. 
 48dp by default.
 ```java
@@ -141,7 +145,7 @@ builder.setCellHeight(Utils.dp(this, 52);
 ```
 
 ***
-### Set Dividers
+## Set Dividers
 Boolean or BoolRes types.
 ```java
 builder.setDividers(true);
@@ -149,11 +153,11 @@ builder.setDividers(R.bool.dividers);
 ```
 
 ***
-### Set Divider color
+## Set Divider color
 Coming soon
 
 ***
-### Set Title multiline
+## Set Title multiline
 Boolean or BoolRes types.
 ```java
 builder.setTitleMultiline(true);
@@ -161,7 +165,7 @@ builder.setTitleMultiline(R.bool.multiline);
 ```
 
 *** 
-### Set Dark theme.
+## Set Dark theme.
 Boolean or BoolRes types.
 ```java
 builder.setDarkTheme(true);
@@ -169,11 +173,11 @@ builder.setDarkTheme(R.bool.multiline);
 ```
 
 *** 
-### Set Theme
+## Set Theme
 Coming soon.
 
 ***
-### Set Window dimming
+## Set Window dimming
 Integer type. Range from 0 to 255.
 ```java
 builder.setWindowDimming(100);
