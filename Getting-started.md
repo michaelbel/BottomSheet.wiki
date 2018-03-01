@@ -12,6 +12,7 @@ dependencies {
 **2.** Create dialog and show him:
 ```java
 private void showDialog() {
+
     int[] items = new int[] {
         R.string.share,
         R.string.upload,
