@@ -233,5 +233,4 @@ builder.show();
 ```
 
 ## @Deprecated
-
 setCustomView(...) - Use setView instead.
