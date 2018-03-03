@@ -66,10 +66,35 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
 
 ***
 ## Set Menu
-Coming soon.
+1. Create a menu layout file:
+```xml
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="@string/share"
+          android:icon="@drawable/ic_share"/>
+
+    <item android:title="@string/upload"
+          android:icon="@drawable/ic_upload"/>
+
+    <item android:title="@string/copy"
+          android:icon="@drawable/ic_copy"/>
+
+    <item android:title="@string/print_this_page"
+          android:icon="@drawable/ic_printer"/>
+</menu>
+
+2. Call setMenu:
+```java
+builder.setMenu(R.menu.menu_items, new DialogInterface.OnClickListener() {
+    @Override
+    public void onClick(DialogInterface dialog, int which) {
+        // your code here.
+    }
+});
+```
 
 ***
-## Set CustomView
+## Set View
 Coming soon.
 
 ***
@@ -205,3 +230,7 @@ builder.setCallback(new BottomSheetCallback() {
 ```java
 builder.show();
 ```
+
+## @Deprecated
+
+setCustomView(...) - Use setView instead.
