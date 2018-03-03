@@ -54,6 +54,7 @@ int[] items = new int[] {
 ```
 
 Secondly, if you want to use the icons:
+
 ```java
 int[] icons = new int[] {
     R.drawable.ic_share,
@@ -78,6 +79,7 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
 
 ## Set Menu
 1. Create a menu layout file:
+
 ```xml
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -111,6 +113,7 @@ builder.setMenu(R.menu.menu_items, new DialogInterface.OnClickListener() {
 ## Set Content type
 BottomSheet.LIST or BottomSheet.GRID types.
 List by default.
+
 ```java
 builder.setContentType(BottomSheet.LIST);
 builder.setContentType(BottomSheet.GRID);
@@ -120,6 +123,7 @@ builder.setContentType(BottomSheet.GRID);
 
 ## Set Title text color
 Examples:
+
 ```java
 builder.setTitleTextColor(Color.RED);
 builder.setTitleTextColor(0xFFFF5252);
@@ -131,6 +135,7 @@ builder.setTitleTextColor(ContextCompat.getColor(context, R.color.my_color));
 
 ## Set Items text color
 Examples:
+
 ```java
 builder.setItemTextColor(Color.RED);
 builder.setItemTextColor(0xFFFF5252);
@@ -142,6 +147,7 @@ builder.setItemTextColor(ContextCompat.getColor(context, R.color.my_color));
 
 ## Set Background color
 Examples:
+
 ```java
 builder.setBackgroundColor(Color.RED);
 builder.setBackgroundColor(0xFFFF5252);
@@ -153,6 +159,7 @@ builder.setBackgroundColor(ContextCompat.getColor(context, R.color.my_color));
 
 ## Set Icons color
 Examples:
+
 ```java
 builder.setIconColor(Color.RED);
 builder.setIconColor(0xFFFF5252);
@@ -162,17 +169,14 @@ builder.setIconColor(ContextCompat.getColor(context, R.color.my_color));
 
 **************************************************************************************************************************
 
-## Set Items selector
-Coming soon.
-
-**************************************************************************************************************************
-
 ## Set Full width
 Boolean or BoolRes types.
+
 ```java
 builder.setFullWidth(true);
 builder.setFullWidth(R.bool.full_width);
 ```
+
 Full width|Default
 ----|----
 ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
@@ -181,7 +185,8 @@ Full width|Default
 
 ## Set Cell height
 Integer type.
-48dp by default.
+48dp default.
+
 ```java
 builder.setCellHeight(Utils.dp(this, 52);
 ```
@@ -190,23 +195,21 @@ builder.setCellHeight(Utils.dp(this, 52);
 
 ## Set Dividers
 Boolean or BoolRes types.
+
 ```java
 builder.setDividers(true);
 builder.setDividers(R.bool.dividers);
 ```
+
 Light|Dark
 ----|----
 ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers_1.jpg) | ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers_2.jpg)
 
 **************************************************************************************************************************
 
-## Set Divider color
-Coming soon
-
-**************************************************************************************************************************
-
 ## Set Title multiline
 Boolean or BoolRes types.
+
 ```java
 builder.setTitleMultiline(true);
 builder.setTitleMultiline(R.bool.multiline);
@@ -216,6 +219,7 @@ builder.setTitleMultiline(R.bool.multiline);
 
 ## Set Dark theme.
 Boolean or BoolRes types.
+
 ```java
 builder.setDarkTheme(true);
 builder.setDarkTheme(R.bool.multiline);
@@ -223,13 +227,9 @@ builder.setDarkTheme(R.bool.multiline);
 
 **************************************************************************************************************************
 
-## Set Theme
-Coming soon.
-
-**************************************************************************************************************************
-
 ## Set Window dimming
 Integer type. Range from 0 to 255.
+
 ```java
 builder.setWindowDimming(100);
 ```
@@ -238,6 +238,7 @@ builder.setWindowDimming(100);
 
 ## Set Callback
 BottomSheetCallback type.
+
 ```java
 builder.setCallback(new BottomSheetCallback() {
     @Override
@@ -256,6 +257,21 @@ builder.setCallback(new BottomSheetCallback() {
 
 ## Set View
 Coming soon.
+
+**************************************************************************************************************************
+
+## Set Items selector
+Coming soon.
+
+**************************************************************************************************************************
+
+## Set Theme
+Coming soon.
+
+**************************************************************************************************************************
+
+## Set Divider color
+Coming soon
 
 **************************************************************************************************************************
 
