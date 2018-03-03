@@ -177,9 +177,9 @@ Boolean or BoolRes types.
 builder.setDividers(true);
 builder.setDividers(R.bool.dividers);
 ```
-Dividers light|Dividers dark
+Light|Dark
 ----|----
-![df](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers.png) | ![ds](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers.png)
+![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers_1.jpg) | ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers_2.jpg)
 
 ***
 ## Set Divider color
