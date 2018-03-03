@@ -82,6 +82,7 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
     <item android:title="@string/print_this_page"
           android:icon="@drawable/ic_printer"/>
 </menu>
+```
 
 2. Call setMenu:
 ```java
