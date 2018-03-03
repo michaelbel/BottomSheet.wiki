@@ -3,26 +3,33 @@ import org.michaelbel.bottomsheet.BottomSheet;
 import org.michaelbel.bottomsheet.BottomSheetCallback;
 import org.michaelbel.bottomsheet.Utils;
 ```
+
 ```java
 BottomSheet.Builder builder = new BottomSheet.Builder(context);
 ```
-***
+
+**************************************************************************************************************************
 
 ## Set Title
 CharSequence, String or StringRes types.
+
 ```java
 builder.setTitle("My title");
-builder.setTitle(R.string.my_title);
+builder.setTitle(R.string.title_text);
 ```
-And title textView getter:
+
+Title textView getter:
+
 ```java
-builder.getTitleTextView().setText("Any my text");
-builder.getTitleTextView().setLinex(2);
+builder.getTitleTextView().setText("My text");
+builder.getTitleTextView().setTextSize(14);
 ```
-***
+
+**************************************************************************************************************************
 
 ## Set Items
 Firstly, set the items: (CharSequence, String or StringRes types) like this:
+
 ```java
 String[] items = new String[] {
     "Share",
@@ -45,6 +52,7 @@ int[] items = new int[] {
     R.string.print_this_page
 };
 ```
+
 Secondly, if you want to use the icons:
 ```java
 int[] icons = new int[] {
@@ -54,7 +62,9 @@ int[] icons = new int[] {
     R.drawable.ic_print
 };
 ```
+
 And call the method:
+
 ```java
 builder.setItems(items, icons, new DialogInterface.OnClickListener() {
     @Override
@@ -64,7 +74,8 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
 });
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Menu
 1. Create a menu layout file:
 ```xml
@@ -84,7 +95,8 @@ builder.setItems(items, icons, new DialogInterface.OnClickListener() {
 </menu>
 ```
 
-2. Call setMenu:
+2. Call the method:
+
 ```java
 builder.setMenu(R.menu.menu_items, new DialogInterface.OnClickListener() {
     @Override
@@ -94,11 +106,8 @@ builder.setMenu(R.menu.menu_items, new DialogInterface.OnClickListener() {
 });
 ```
 
-***
-## Set View
-Coming soon.
+**************************************************************************************************************************
 
-***
 ## Set Content type
 BottomSheet.LIST or BottomSheet.GRID types.
 List by default.
@@ -107,7 +116,8 @@ builder.setContentType(BottomSheet.LIST);
 builder.setContentType(BottomSheet.GRID);
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Title text color
 Examples:
 ```java
@@ -117,7 +127,8 @@ builder.setTitleTextColor(getResources().getColor(R.color.my_color));
 builder.setTitleTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Items text color
 Examples:
 ```java
@@ -127,7 +138,8 @@ builder.setItemTextColor(getResources().getColor(R.color.my_color));
 builder.setItemTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Background color
 Examples:
 ```java
@@ -137,7 +149,8 @@ builder.setBackgroundColor(getResources().getColor(R.color.my_color));
 builder.setBackgroundColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Icons color
 Examples:
 ```java
@@ -147,11 +160,13 @@ builder.setIconColor(getResources().getColor(R.color.my_color));
 builder.setIconColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Items selector
 Coming soon.
 
-*** 
+**************************************************************************************************************************
+
 ## Set Full width
 Boolean or BoolRes types.
 ```java
@@ -162,7 +177,8 @@ Full width|Default
 ----|----
 ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
 
-***
+**************************************************************************************************************************
+
 ## Set Cell height
 Integer type.
 48dp by default.
@@ -170,7 +186,8 @@ Integer type.
 builder.setCellHeight(Utils.dp(this, 52);
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Dividers
 Boolean or BoolRes types.
 ```java
@@ -181,11 +198,13 @@ Light|Dark
 ----|----
 ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers_1.jpg) | ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers_2.jpg)
 
-***
+**************************************************************************************************************************
+
 ## Set Divider color
 Coming soon
 
-***
+**************************************************************************************************************************
+
 ## Set Title multiline
 Boolean or BoolRes types.
 ```java
@@ -193,7 +212,8 @@ builder.setTitleMultiline(true);
 builder.setTitleMultiline(R.bool.multiline);
 ```
 
-*** 
+**************************************************************************************************************************
+
 ## Set Dark theme.
 Boolean or BoolRes types.
 ```java
@@ -201,18 +221,21 @@ builder.setDarkTheme(true);
 builder.setDarkTheme(R.bool.multiline);
 ```
 
-*** 
+**************************************************************************************************************************
+
 ## Set Theme
 Coming soon.
 
-***
+**************************************************************************************************************************
+
 ## Set Window dimming
 Integer type. Range from 0 to 255.
 ```java
 builder.setWindowDimming(100);
 ```
 
-***
+**************************************************************************************************************************
+
 ## Set Callback
 BottomSheetCallback type.
 ```java
@@ -229,11 +252,19 @@ builder.setCallback(new BottomSheetCallback() {
 });
 ```
 
-***
+**************************************************************************************************************************
+
+## Set View
+Coming soon.
+
+**************************************************************************************************************************
+
 ## Show dialog
 ```java
 builder.show();
 ```
+
+**************************************************************************************************************************
 
 ## @Deprecated
 setCustomView(...) - Use setView instead.
