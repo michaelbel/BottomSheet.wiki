@@ -1,8 +1,6 @@
 ## BottomSheet library installation:
 
 **1.** Add a dependency to your `build.gradle` file:
-
-Gradle:
 ```gradle
 dependencies {
     implementation 'org.michaelbel:bottomsheet:1.1.6'
