@@ -158,9 +158,9 @@ Boolean or BoolRes types.
 builder.setFullWidth(true);
 builder.setFullWidth(R.bool.full_width);
 ```
-Full width|By default
+Full width|Вefault
 ----|----
-![image1](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![image2](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
+![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_1.jpg) | ![](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_fullwidth_2.jpg)
 
 ***
 ## Set Cell height
@@ -177,6 +177,9 @@ Boolean or BoolRes types.
 builder.setDividers(true);
 builder.setDividers(R.bool.dividers);
 ```
+Dividers light|Dividers dark
+----|----
+![df](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers.png) | ![ds](https://github.com/michaelbel/BottomSheet/blob/master/images/wiki/img_dividers.png)
 
 ***
 ## Set Divider color
