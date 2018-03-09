@@ -28,7 +28,7 @@ builder.getTitleTextView().setTextSize(14);
 **************************************************************************************************************************
 
 ## Set Items
-Firstly, set the items: (CharSequence, String or StringRes types) like this:
+Firstly, set the items: (CharSequence, String, StringRes, ArrayRes types) like this:
 
 ```java
 String[] items = new String[] {
@@ -52,8 +52,17 @@ int[] items = new int[] {
     R.string.print_this_page
 };
 ```
+XML string array. Get it: R.array.strings.
+```xml
+<string-array name="strings">
+    <item>Share</item>
+    <item>Upload</item>
+    <item>Copy</item>
+    <item>Print</item>
+</string-array>
+```
 
-Secondly, if you want to use the icons:
+Secondly, if you want to use the icons (Drawable, Int types):
 
 ```java
 int[] icons = new int[] {
@@ -61,6 +70,13 @@ int[] icons = new int[] {
     R.drawable.ic_upload,
     R.drawable.ic_copy,
     R.drawable.ic_print
+};
+
+Drawable[] icons = new Drawable[] {
+    ContextCompat.getDrawable(context, R.drawable.ic_share),
+    ContextCompat.getDrawable(context, R.drawable.ic_upload),
+    ContextCompat.getDrawable(context, R.drawable.ic_copy),
+    ContextCompat.getDrawable(context, R.drawable.ic_print)
 };
 ```
 
