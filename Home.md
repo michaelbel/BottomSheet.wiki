@@ -3,7 +3,7 @@
 **1.** Add a dependency to your `build.gradle` file:
 ```gradle
 dependencies {
-    implementation 'org.michaelbel:bottomsheet:1.1.7'
+    implementation 'org.michaelbel:bottomsheet:1.1.8'
 }
 ```
 
