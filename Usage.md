@@ -52,7 +52,7 @@ int[] items = new int[] {
     R.string.print_this_page
 };
 ```
-XML string array. Get it: R.array.strings.
+XML string array:
 ```xml
 <string-array name="strings">
     <item>Share</item>
@@ -138,7 +138,6 @@ builder.setContentType(BottomSheet.GRID);
 **************************************************************************************************************************
 
 ## Set Title text color
-Examples:
 
 ```java
 builder.setTitleTextColor(Color.RED);
@@ -147,10 +146,13 @@ builder.setTitleTextColor(getResources().getColor(R.color.my_color));
 builder.setTitleTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
+Direct call:
+```java
+builder.setTitleTextColorRes(R.color.my_color);
+```
 **************************************************************************************************************************
 
 ## Set Items text color
-Examples:
 
 ```java
 builder.setItemTextColor(Color.RED);
@@ -159,11 +161,13 @@ builder.setItemTextColor(getResources().getColor(R.color.my_color));
 builder.setItemTextColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
+Direct call:
+```java
+builder.setItemTextColorRes(R.color.my_color);
+```
 **************************************************************************************************************************
 
 ## Set Background color
-Examples:
-
 ```java
 builder.setBackgroundColor(Color.RED);
 builder.setBackgroundColor(0xFFFF5252);
@@ -171,10 +175,13 @@ builder.setBackgroundColor(getResources().getColor(R.color.my_color));
 builder.setBackgroundColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
+Direct call:
+```java
+builder.setBackgroundColorRes(R.color.my_color);
+```
 **************************************************************************************************************************
 
 ## Set Icons color
-Examples:
 
 ```java
 builder.setIconColor(Color.RED);
@@ -183,10 +190,14 @@ builder.setIconColor(getResources().getColor(R.color.my_color));
 builder.setIconColor(ContextCompat.getColor(context, R.color.my_color));
 ```
 
+Direct call:
+```java
+builder.setIconColorRes(R.color.my_color);
+```
 **************************************************************************************************************************
 
 ## Set Full width
-Boolean or BoolRes types.
+Boolean, BoolRes types.
 
 ```java
 builder.setFullWidth(true);
@@ -200,7 +211,7 @@ Full width|Default
 **************************************************************************************************************************
 
 ## Set Cell height
-Integer type.
+Int type.
 48dp default.
 
 ```java
@@ -210,7 +221,7 @@ builder.setCellHeight(Utils.dp(this, 52);
 **************************************************************************************************************************
 
 ## Set Dividers
-Boolean or BoolRes types.
+Boolean, BoolRes types.
 
 ```java
 builder.setDividers(true);
@@ -224,7 +235,7 @@ Light|Dark
 **************************************************************************************************************************
 
 ## Set Title multiline
-Boolean or BoolRes types.
+Boolean, BoolRes types.
 
 ```java
 builder.setTitleMultiline(true);
@@ -234,7 +245,7 @@ builder.setTitleMultiline(R.bool.multiline);
 **************************************************************************************************************************
 
 ## Set Dark theme.
-Boolean or BoolRes types.
+Boolean, BoolRes types.
 
 ```java
 builder.setDarkTheme(true);
@@ -244,22 +255,41 @@ builder.setDarkTheme(R.bool.multiline);
 **************************************************************************************************************************
 
 ## Set Window dimming
-Integer type. Range from 0 to 255.
+Int type. Range from 0 to 255.
 
 ```java
 builder.setWindowDimming(100);
 ```
 
 **************************************************************************************************************************
+## Set Show listener
+```java
+builder.setOnShowListener(new DialogInterface.OnShowListener() {
+    @Override
+    public void onShow(DialogInterface dialog) {
+        // your code here.
+    }
+});
+```
+
+**************************************************************************************************************************
+## Set Dismiss listener
+```java
+builder.setOnDismissListener(new DialogInterface.OnDismissListener() {
+    @Override
+    public void onDismiss(DialogInterface dialog) {
+        // your code here.
+    }
+});
+```
+**************************************************************************************************************************
 
 ## Set Callback
-BottomSheetCallback type.
-
 ```java
 builder.setCallback(new BottomSheetCallback() {
     @Override
     public void onShown() {
-        // your code here.        
+        // your code here.
     }
 
     @Override
@@ -274,6 +304,10 @@ builder.setCallback(new BottomSheetCallback() {
 ## Set View
 Coming soon.
 
+Getter:
+```java
+builder.getView();
+```
 **************************************************************************************************************************
 
 ## Set Items selector
