@@ -262,6 +262,13 @@ builder.setWindowDimming(100);
 ```
 
 **************************************************************************************************************************
+## Set FloatingActionButton behavior
+BottomSheet.FAB_SLIDE_UP or BottomSheet.FAB_SHOW_HIDE types.
+```java
+builder.setFabBehavior(floatingActionButton, BottomSheet.FAB_SHOW_HIDE);
+```
+
+**************************************************************************************************************************
 ## Set Show listener
 ```java
 builder.setOnShowListener(new DialogInterface.OnShowListener() {
