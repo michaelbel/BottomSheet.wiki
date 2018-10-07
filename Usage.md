@@ -35,14 +35,18 @@ String[] items = new String[] {
     "Copy",
     "Print this page"
 };
+```
 
+```java
 CharSequence[] items = new CharSequence[] {
     "Share",
     "Upload",
     "Copy",
     "Print this page"
 };
+```
 
+```java
 int[] items = new int[] {
     R.string.share,
     R.string.upload,
@@ -69,7 +73,9 @@ int[] icons = new int[] {
     R.drawable.ic_copy,
     R.drawable.ic_print
 };
+```
 
+```java
 Drawable[] icons = new Drawable[] {
     ContextCompat.getDrawable(context, R.drawable.ic_share),
     ContextCompat.getDrawable(context, R.drawable.ic_upload),
